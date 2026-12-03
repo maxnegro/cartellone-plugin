@@ -1,6 +1,16 @@
 # cartellone-plugin
 Wordpress plugin for managing theatrical events
 
+## Duplicare uno spettacolo
+
+Nella pagina **Spettacoli > Tutti gli spettacoli**, usare l'azione
+**Duplica come bozza** sotto il titolo. Il plugin copia contenuto, campi
+personalizzati, data, orario, link VivaTicket, immagine in evidenza e
+tassonomie, quindi apre il nuovo spettacolo nell'editor.
+
+La copia viene sempre salvata come bozza e non compare nel frontend finché
+non viene pubblicata manualmente.
+
 ## Nascondere moduli/sezioni quando un loop Divi è vuoto
 
 ### Cos'è
