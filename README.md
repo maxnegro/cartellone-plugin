@@ -1,6 +1,19 @@
 # cartellone-plugin
 Wordpress plugin for managing theatrical events
 
+## Creare il pacchetto di installazione
+
+Dalla directory principale del plugin eseguire:
+
+```sh
+./scripts/build-zip.sh
+```
+
+Lo script richiede il comando `zip` e crea `cartellone-plugin.zip`, pronto
+per essere caricato da **Plugin > Aggiungi nuovo > Carica plugin**. L'archivio
+esistente viene sostituito e contiene i file del plugin sotto la directory
+`cartellone-plugin/`; file Git, script di build e artefatti locali sono esclusi.
+
 ## Duplicare uno spettacolo
 
 Nella pagina **Spettacoli > Tutti gli spettacoli**, usare l'azione

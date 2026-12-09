@@ -37,3 +37,7 @@ dwsync.xml
 intermediate
 .idea
 cache
+
+# Build artifacts
+*.zip
+.cartellone-build.*
